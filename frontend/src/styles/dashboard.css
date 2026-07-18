@@ -1,0 +1,331 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+body {
+    margin: 0;
+    background: #eef3f8;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1e293b;
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.dashboard-cards {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+}
+
+.dashboard-card {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: #ffffff;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    border: 1px solid #edf2f7;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(37, 99, 235, 0.15);
+}
+
+.card-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    font-size: 40px;
+
+    background: #f1f5f9;
+}
+
+.dashboard-card h3 {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.dashboard-card h1 {
+    margin-top: 8px;
+    margin-bottom: 0;
+    font-size: 38px;
+    color: #2563eb;
+}
+
+.total .card-icon {
+    background: #dbeafe;
+}
+
+.today .card-icon {
+    background: #dcfce7;
+}
+
+.positive .card-icon {
+    background: #fef3c7;
+}
+
+/* ===========================
+   MAIN GRID
+=========================== */
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 22px;
+    padding: 20px;
+}
+
+/* ===========================
+   COMMON CARD
+=========================== */
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 18px;
+    border: 1px solid #edf2f7;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.card h2,
+.card h3 {
+    margin-top: 0;
+    color: #2563eb;
+}
+
+.card h4 {
+    color: #1e293b;
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.card input,
+.card textarea,
+.card select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 10px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid #d7dee8;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+
+    transition: .25s;
+
+}
+
+.card input:focus,
+.card textarea:focus,
+.card select:focus {
+
+    outline: none;
+
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.card button {
+
+    width: 100%;
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.card button:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+
+}
+
+/* ===========================
+   HISTORY
+=========================== */
+
+.history-card {
+    overflow-x: auto;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-box {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.type-badge {
+    background: #dbeafe;
+    color: #2563eb;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.positive-badge {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.negative-badge {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+
+.edit-btn {
+    background: #2563eb !important;
+    margin-right: 8px;
+}
+
+.delete-btn {
+    background: #dc2626 !important;
+}
+
+.export-btn {
+
+    background: #16a34a;
+
+    color: white;
+
+    padding: 10px 15px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+.export-btn:hover {
+
+    background: #15803d;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:1000px) {
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-cards {
+        flex-direction: column;
+    }
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #edf2f7;
+}
